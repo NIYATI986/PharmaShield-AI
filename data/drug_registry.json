@@ -1,0 +1,93 @@
+{
+  "_meta": {
+    "description": "Mock official drug registry simulating a government/CDSCO-style medicine database. In production this would be replaced by live integration with CDSCO, WHO GBT, or OpenFDA APIs.",
+    "version": "1.0.0",
+    "source": "Synthetic demo data for PharmaShield AI"
+  },
+  "records": [
+    {
+      "medicine_name": "Paracetamol",
+      "brand_name": "Calpol",
+      "manufacturer": "GlaxoSmithKline Pharmaceuticals Ltd",
+      "composition": "Paracetamol 500mg",
+      "dosage": "500mg",
+      "license_number": "MH-MZ-2019-000123",
+      "valid_batch_prefixes": ["CAL", "GSK"],
+      "packaging_colors": ["white", "blue"],
+      "pill_color": "white",
+      "pill_shape": "round",
+      "storage_instructions": "Store below 25C, protect from light and moisture",
+      "typical_mrp_range": [25, 40]
+    },
+    {
+      "medicine_name": "Azithromycin",
+      "brand_name": "Azithral",
+      "manufacturer": "Alembic Pharmaceuticals Ltd",
+      "composition": "Azithromycin 500mg",
+      "dosage": "500mg",
+      "license_number": "GJ-AL-2018-004521",
+      "valid_batch_prefixes": ["AZT", "ALM"],
+      "packaging_colors": ["yellow", "white"],
+      "pill_color": "white",
+      "pill_shape": "capsule",
+      "storage_instructions": "Store in a cool dry place below 30C",
+      "typical_mrp_range": [110, 140]
+    },
+    {
+      "medicine_name": "Amoxicillin",
+      "brand_name": "Novamox",
+      "manufacturer": "Cipla Ltd",
+      "composition": "Amoxicillin 500mg",
+      "dosage": "500mg",
+      "license_number": "MH-CP-2017-009981",
+      "valid_batch_prefixes": ["NVX", "CPL"],
+      "packaging_colors": ["red", "white"],
+      "pill_color": "red",
+      "pill_shape": "capsule",
+      "storage_instructions": "Store below 25C, keep container tightly closed",
+      "typical_mrp_range": [80, 100]
+    },
+    {
+      "medicine_name": "Atorvastatin",
+      "brand_name": "Atorva",
+      "manufacturer": "Sun Pharmaceutical Industries Ltd",
+      "composition": "Atorvastatin 10mg",
+      "dosage": "10mg",
+      "license_number": "GJ-SP-2016-002210",
+      "valid_batch_prefixes": ["ATV", "SUN"],
+      "packaging_colors": ["white", "green"],
+      "pill_color": "white",
+      "pill_shape": "oval",
+      "storage_instructions": "Store below 30C, protect from moisture",
+      "typical_mrp_range": [90, 130]
+    },
+    {
+      "medicine_name": "Metformin",
+      "brand_name": "Glycomet",
+      "manufacturer": "USV Private Limited",
+      "composition": "Metformin Hydrochloride 500mg",
+      "dosage": "500mg",
+      "license_number": "MH-USV-2015-007745",
+      "valid_batch_prefixes": ["GLY", "USV"],
+      "packaging_colors": ["white", "blue"],
+      "pill_color": "white",
+      "pill_shape": "round",
+      "storage_instructions": "Store below 25C in a dry place",
+      "typical_mrp_range": [30, 55]
+    },
+    {
+      "medicine_name": "Ibuprofen",
+      "brand_name": "Brufen",
+      "manufacturer": "Abbott Healthcare Pvt Ltd",
+      "composition": "Ibuprofen 400mg",
+      "dosage": "400mg",
+      "license_number": "MH-AH-2014-003398",
+      "valid_batch_prefixes": ["BRF", "ABT"],
+      "packaging_colors": ["orange", "white"],
+      "pill_color": "orange",
+      "pill_shape": "round",
+      "storage_instructions": "Store below 30C, protect from light",
+      "typical_mrp_range": [35, 60]
+    }
+  ]
+}
