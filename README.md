@@ -7,8 +7,7 @@ verifies medicine packaging authenticity, computes a calibrated **0–100 Authen
 pharmacy, hospital, customs department, or drug regulator could plausibly deploy.
 
 >  **Scope note:** This is a research/portfolio-grade reference implementation. It uses a small mock
-> drug registry and a synthetic training dataset (see [`docs/THEORY.md`](docs/THEORY.md) for why, and
-> how to swap in real data). It is **not** connected to a live government drug database and must not be
+> drug registry and a synthetic training dataset . It is **not** connected to a live government drug database and must not be
 > used for real-world authenticity decisions without proper regulatory-grade validation.
 
 ---
