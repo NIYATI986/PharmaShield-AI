@@ -127,25 +127,11 @@ docstring and [`docs/THEORY.md`](docs/THEORY.md).
 
 ---
 
-## 5. Documentation
-
-- [`docs/THEORY.md`](docs/THEORY.md) — problem statement, datasets, EDA approach, CV/OCR/NLP/ML
-  technique comparisons, feature-engineering math, MLOps notes.
-- [`docs/ARCHITECTURE.md`](docs/ARCHITECTURE.md) — system + sequence diagrams (Mermaid).
-- [`docs/VIVA_QUESTIONS.md`](docs/VIVA_QUESTIONS.md) — 100+ viva/interview questions with answers.
-- [`docs/RESUME_PITCH.md`](docs/RESUME_PITCH.md) — resume bullets, GitHub/LinkedIn description,
-  elevator pitch, STAR-format interview answers.
-- [`docs/RESEARCH_PAPER_OUTLINE.md`](docs/RESEARCH_PAPER_OUTLINE.md) — IEEE-style paper skeleton.
-- [`docs/FUTURE_WORK.md`](docs/FUTURE_WORK.md) — roadmap (blockchain traceability, mobile app,
-  federated learning, edge deployment, etc).
-
----
-
-## 6. Tech stack
+## 5. Tech stack
 
 Python · OpenCV · Tesseract OCR · scikit-learn · XGBoost · SHAP · FastAPI · Streamlit · ReportLab ·
 Plotly · pyzbar · fuzzywuzzy · Docker
 
-## 7. License / disclaimer
+## 6. License / disclaimer
 
-Educational/portfolio project. Not a certified medical device or regulatory tool.
+Educational project. Not a certified medical device or regulatory tool.
